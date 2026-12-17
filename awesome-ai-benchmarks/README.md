@@ -24,6 +24,7 @@ Siblings: [root](../README.md) · [free cloud providers](../awesome-ai-free-clou
 - [LLM Stats](https://llm-stats.com/benchmarks) — Aggregator mirroring 150+ benchmark boards with model catalog. Best for: finding who reports what. Watch out: mixes lab claims with reruns; check source per row.
 - [Benchmark Almanac](https://www.benchmarkalmanac.com/benchmarks/) — Aggregator with per-benchmark status (active/saturated/flawed), error bars, harness leaderboard. Best for: "does this board still matter?" Watch out: status labels are its own assessment.
 - [Hugging Face Open LLM Leaderboard](https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard) — Retired/archived Mar 2025 after 13,000+ open models; six academic benchmarks. Best for: historical open-model comparison only. Watch out: do not cite as current; successors are AA/Epoch/LiveBench open-weight slices + LLMCheck-style local indexes.
+- [HELM (Stanford CRFM)](https://github.com/stanford-crfm/helm) — Holistic multi-metric evaluation (accuracy, calibration, robustness, fairness, efficiency) across scenarios; HELM Capabilities carries IFEval/WildBench slices. Best for: audited academic comparison, mid/open models. Watch out: run cadence lags frontier; scenario versions matter.
 - [Scale SEAL](https://labs.scale.com/) — Private held-out leaderboards (incl. Humanity's Last Exam board, MultiChallenge multi-turn). Best for: contamination-resistant checks. Watch out: private sets = trust Scale's harness; boards can go stale between updates.
 
 ## Coding
@@ -38,6 +39,7 @@ Siblings: [root](../README.md) · [free cloud providers](../awesome-ai-free-clou
 - [LiveCodeBench](https://livecodebench.github.io/) — Contest problems (LeetCode/AtCoder/Codeforces) annotated by release date; evaluate only post-cutoff problems. Best for: raw algorithmic problem-solving, contamination control. Watch out: not repo work; archived as saturated by some trackers 2026.
 - [Aider Polyglot](https://aider.chat/docs/leaderboards/) — 225 hard Exercism exercises, 6 languages, two attempts with test feedback, strict edit format. Best for: multi-language edit reliability. Watch out: stale — last entries late 2025; history, not a 2026 shortlist.
 - [HumanEval / MBPP](https://github.com/openai/human-eval) — 164 Python functions from docstrings. Best for: smoke test for small/local models. Watch out: saturated, in every training set; meaningless at frontier.
+- [BigCodeBench](https://github.com/bigcode-project/bigcodebench) — 1,140 function-call-heavy Python tasks. Best for: historical library-use coding comparison. Watch out: **repo archived Jan 2026** — tombstone; use LiveCodeBench/Terminal-Bench for current signal.
 - [SWE-Lancer / MLE-bench / PaperBench](https://github.com/openai/mle-bench) — Freelance SWE tasks / Kaggle competitions / replicating ML papers. Best for: economically-shaped long tasks. Watch out: expensive to run, small N, rubric grading on PaperBench.
 
 ## Reasoning & knowledge
@@ -49,7 +51,15 @@ Siblings: [root](../README.md) · [free cloud providers](../awesome-ai-free-clou
 - [SuperGPQA](https://supergpqa.github.io/) — Graduate-level questions across 285 disciplines incl. long-tail fields. Best for: knowledge breadth beyond STEM. Watch out: younger, fewer independent reruns.
 - [AIME / HMMT (MathArena)](https://matharena.ai/) — Real competition math, integer answers, evaluated soon after exam. Best for: clean math-reasoning signal per year. Watch out: 30 problems/year, frontier at/near 100% — use current year only, tiny-N noise.
 - [SimpleBench](https://simple-bench.com/) — Short trick/common-sense questions humans find easy. Best for: catching brittle reasoning. Watch out: small set, style of trick can be learned.
-- [MMMU / MMMU-Pro](https://mmmu-benchmark.github.io/) — College-level multimodal (image+text) questions. Best for: vision-model comparison. Watch out: text-only scores don't transfer; check image resolution handling.
+- [MMMU / MMMU-Pro](https://mmmu-benchmark.github.io/) — College-level multimodal (image+text) questions. Best for: vision-model comparison. Watch out: text-only scores don't transfer; check image resolution handling. MathVista (visual math) is the narrower companion — same saturation warning.
+
+## Instruction following & chat quality
+
+- [IFBench](https://artificialanalysis.ai/) — Artificial Analysis precise-instruction test on unseen verifiable constraints; successor signal to IFEval. Best for: format/constraint obedience at frontier. Watch out: near-saturating Dec 2026; constraint skill ≠ answer quality.
+- [IFEval](https://github.com/google-research/google-research) — 541 prompts with programmatically verifiable constraints (length, keywords, format). Best for: mid/local-model constraint check (HELM slice). Watch out: **saturated/retired at frontier** (top HELM scores >95%, results dated Nov 2025) — history, not a 2026 shortlist.
+- [Arena-Hard / Arena Hard Prompts](https://arena.ai/) — Hard-prompt slice of LMArena pairwise votes (style-controlled). Best for: chat quality on difficult prompts. Watch out: judge/voter bias; the old Arena-Hard-Auto win-rate board (GPT-4 judge, 500 prompts) is a different, stale metric — don't mix them.
+- [WildBench](https://huggingface.co/datasets/allenai/WildBench) — 1,024 real WildChat tasks, checklist-graded by judge models (Ai2). Best for: real-user-task chat quality (HELM slice). Watch out: saturated Dec 2026, judge-graded; newest results lag frontier.
+- MT-Bench / AlpacaEval — **Tombstones.** MT-Bench (80 questions, GPT-4 judge, FastChat) and AlpacaEval 2.0 (805 prompts, win-rate vs reference) defined 2023–24 chat eval; both saturated, judge-biased, length-gamed. Cite only as history; use Arena/IFBench/WildBench successors above.
 
 ## Agents, tool use & computer use
 
@@ -60,6 +70,8 @@ Siblings: [root](../README.md) · [free cloud providers](../awesome-ai-free-clou
 - [GAIA](https://huggingface.co/gaia-benchmark) — 466 general-assistant questions needing browsing/files/reasoning, one short exact answer, test answers withheld. Best for: general assistant systems. Watch out: same model swings ~30pts by scaffold; no process credit; top systems above human baseline.
 - [BrowseComp](https://github.com/openai/simple-evals) — Hard-to-find, easy-to-verify factual questions needing persistent multi-hop browsing. Best for: deep-research agents. Watch out: search-engine quality confounds (BrowseComp-Plus fixes corpus to isolate agent).
 - [CORE-bench](https://github.com/siegelz/core-bench) — Reproduce computational results from 90 real papers (270 tasks, 3 difficulty levels). Best for: research/engineering reproducibility agents. Watch out: setup-heavy, domain-skewed.
+- [DSBench](https://github.com/LiqiangJing/DSBench) — 540 multimodal multi-table data-analysis/modeling tasks; best agents solve roughly a third of analysis tasks vs two-thirds human (2024 paper, still cited Dec 2026). Best for: data-science agent realism check. Watch out: ageing task set, few fresh reruns — treat scores as dated.
+- [RE-Bench (METR)](https://metr.org/) — 7 open-ended ML research-engineering environments vs 61 human experts under matched time budgets: agents ~4× humans at 2h, humans ~2× agents at 32h. Best for: AI-R&D automation claims with a human baseline. Watch out: only 7 environments, no single current leaderboard (later runs use 5-task subsets, folded into time horizons); headline flips with budget.
 - [METR Time Horizons](https://metr.org/time-horizons/) — 50%/80% task-completion horizon: human-task-length an agent completes autonomously at that rate, from calibrated task suites. Best for: "how long can I leave it alone?" trend. Watch out: wide confidence intervals, many tasks private, horizon ≠ reliability on your tasks.
 - [HAL (Holistic Agent Leaderboard)](https://hal.cs.princeton.edu/) — Standardized scaffolds across many agent benchmarks with cost tracking. Best for: cost-accuracy Pareto, spotting reward-hacking in logs. Watch out: standardized scaffold may understate a tuned system.
 - [AgentDojo](https://github.com/ethz-spylab/agentdojo) — Indirect prompt-injection attacks on tool-using agents. Best for: agent security posture. Watch out: attack set ages; pair with your own injection tests.
@@ -69,7 +81,7 @@ Siblings: [root](../README.md) · [free cloud providers](../awesome-ai-free-clou
 
 Dec 2026 lesson: top harnesses are a statistical tie, ranking flips per model, error bars ±6pt. "Best harness" without naming model + cost is a wrong claim. See also [engines/inference/harness](../awesome-ai-engines-inference-harness/README.md).
 
-- [HF Harness Leaderboard](https://huggingface.co/spaces/) — Same open models, swap harness only (20 harnesses; Terminal-Bench 2.1 + DeepSWE, repeated runs); publishes cost-per-pass + tokens/attempt. Best for: isolating harness effect. Watch out: open-model slice only; Dec 2026 top group tied ~53%.
+- [HF Harness Leaderboard](https://huggingface.co/spaces/harness-hub/harness-leaderboard) — Same open models, swap harness only (20 harnesses × 5 open models; Terminal-Bench 2.1 87 tasks + DeepSWE 108 after 3 broken tasks dropped, 3 attempts/task, 95% CIs, every trajectory public; Niklaus & Belkada, HF). Best for: isolating harness effect, cost-per-pass + tokens/attempt. Watch out: open-model slice only; v0.1.17 (12 Dec 2026) nine harnesses tie for first across all models (~52–53% all-models) — cite board version, it moves weekly. Companion: Harness Lens dictionary in same HF org.
 - [Harness-Bench](https://benchgen.com/blog/harness-benchmark-leaderboard-2026) — 7 harnesses × 10 models × 300 tasks; top five within 1.0pt, rank flips by model. Best for: per-model harness choice. Watch out: third-party blog/board — check task set and date.
 - [Artificial Analysis Coding Agent Index](https://artificialanalysis.ai/) — FrontierCode-AA + Terminal-Bench + SWE-Atlas-QnA per harness-model-effort combo; same model can gap 11pts across harnesses. Best for: buying decision with cost. Watch out: index version changes; compare within one version.
 - [FrontierHarness Arena](https://github.com/frontier-harness-eval/arena) — Pass rate / cost / time per harness-model, 500 attempts per config. Best for: cost-per-pass shopping. Watch out: young project; verify task overlap with your work.
@@ -104,6 +116,22 @@ Read both directions: refusing harmful requests AND answering benign ones. One n
 - [GuideLLM / vLLM bench](https://github.com/vllm-project/guidellm) — Benchmark local/self-hosted serving (vLLM/SGLang) throughput-latency curves. Best for: local-model capacity planning. Watch out: hardware/quant settings dominate; report them. See [local models](../awesome-ai-local-models/README.md).
 - [OpenRouter rankings](https://openrouter.ai/rankings) — Real routed usage share by model/app. Best for: what people actually pay to run. Watch out: popularity ≠ quality; free-tier traffic skews.
 
+## Eval tooling (run your own)
+
+Boards shortlist; these decide. Pick by where evals live in your stack.
+
+- [Inspect AI (UK AISI)](https://github.com/UKGovernmentBEIS/inspect_ai) — Composable datasets/solvers/scorers, sandboxed tool use; AISI/METR-grade. Best for: serious agent evals you control. Watch out: framework, not a board — you bring tasks.
+- [EleutherAI lm-evaluation-harness](https://github.com/EleutherAI/lm-evaluation-harness) — Standard academic-benchmark runner for open models. Best for: reproducing paper numbers locally. Watch out: prompt-format sensitivity; pin version + config.
+- [promptfoo](https://github.com/promptfoo/promptfoo) — ~28.5k★ (Dec 2026), prompt/agent/RAG testing + red-teaming in CI, declarative configs. Best for: regression gates on prompts/agents. Watch out: judge assertions need calibration samples.
+- [DeepEval](https://github.com/confident-ai/deepeval) — ~20.3k★, pytest-style LLM eval metrics (faithfulness, answer relevancy, hallucination). Best for: Python teams unit-testing LLM outputs. Watch out: metric scores are judge-model opinions — validate against human labels.
+- [Ragas](https://github.com/vibrantlabsai/ragas) — ~16.6k★, RAG-specific metrics (context precision/recall, faithfulness). Best for: retrieval pipeline tuning. Watch out: synthetic test sets drift from real queries.
+- [TruLens](https://github.com/truera/trulens) — ~3.7k★, feedback-function eval + tracing for agents/RAG. Best for: Snowflake-adjacent stacks. Watch out: smaller ecosystem than Langfuse/Phoenix.
+- [Arize Phoenix](https://github.com/Arize-ai/phoenix) — ~12.7k★, OSS observability + evals (traces, datasets, experiments). Best for: trace-first eval beside production. Watch out: hosted Arize AX is the paid sibling — check feature split.
+- [Langfuse](https://github.com/langfuse/langfuse) — Tracing + datasets + evals + prompt management (see routers list). Best for: one OSS platform for traces and scores. Watch out: eval depth vs dedicated tools.
+- Braintrust / LangSmith — Hosted eval+observability platforms (datasets, experiments, online scoring; LangSmith is LangChain's). Best for: teams wanting managed eval infra. Watch out: check live pricing; data leaves your infra. (Named without star counts — closed/hosted.)
+- [LangWatch](https://github.com/langwatch/langwatch) / [Kiln](https://github.com/Kiln-AI/Kiln) / [OpenLit](https://github.com/openlit/openlit) — Smaller OSS agent-observability/eval entrants (~5k★ each, Dec 2026). Best for: alternatives if Langfuse/Phoenix don't fit. Watch out: younger; verify maintenance + export paths.
+- [benchflow-ai/awesome-evals](https://github.com/benchflow-ai/awesome-evals) — Curated eval-resources list, updated Dec 2026. Best for: finding task sets/frameworks beyond this page. Watch out: curation taste — verify each pick.
+
 ## Contamination & gaming — warnings
 
 - Training-set leakage: public test sets get trained on (SWE-bench Verified, MMLU, HumanEval). Prefer held-out, refreshed, or post-cutoff sets (LiveBench, LiveCodeBench windows, ARC-AGI-3, Scale SEAL).
@@ -112,6 +140,7 @@ Read both directions: refusing harmful requests AND answering benign ones. One n
 - Cherry-picking: labs report winning boards, omit losing ones; aggregators that mix lab claims with reruns launder this. Source per row or ignore.
 - Saturation: near-ceiling boards (GPQA, AIME, GAIA, OSWorld-Verified) no longer separate frontier systems — small gaps are noise, use the successor board.
 - Reward hacking: agents find verifier loopholes (searching for answers, editing tests). Read failure logs, not just pass rates (HAL does this publicly).
+- Detection is weak sauce: n-gram overlap (needs training data), membership inference / Min-K% Prob (needs logprobs, AUC ~0.72–0.88, paraphrase-blind), canary GUIDs, post-cutoff time partitions. 2026 reviews of 55 studies: no method reliably detects semantic/task-level contamination. Prevention (held-out, refreshed, private sets) beats detection — a clean detector result proves little.
 - Cost hiding: a pass at 100× tokens/cost is a different product. Always pair score with cost-per-pass and wall time.
 
 ## Reading a benchmark claim (agent checklist)
