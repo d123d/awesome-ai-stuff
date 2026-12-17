@@ -25,6 +25,11 @@
 - [Kilo Gateway](https://kilo.ai) — Coding-oriented gateway, keyless free-model pool + paid routes. Access: none for free pool, key for paid; PAYG 500+ models at exact provider rates, no token markup (Dec 2026). Free: 200 req/hour/IP (Dec 2026). Best for: keyless coding-agent trials, provider-rate paid models. Watch out: **5% processing fee** on card credit/Kilo Pass purchases (Dec 2026; seats/non-card excluded) — resolved live, $20 credits = $21. Free upstream providers may log prompts/outputs. Dec 2026: Solar Mini 4.5 free on Gateway thru 21 Dec, then $0.10/$0.40 per M tokens (in/out).
 - [LLM Gateway](https://github.com/theopenco/llmgateway) — Open-source OpenRouter alternative, hosted or self-hosted (AGPLv3 core). Access: hosted account or self-host; hosted PAYG provider list rates + flat 5% platform fee on credit top-ups (+1.5% non-US cards on direct top-ups; hosted Stripe Checkout doesn't add it), BYOK free, self-host free (vendor pricing page, Dec 2026). Free: free plan with rate-limited free models reported — check live. Best for: OSS aggregator you can run yourself; DevPass subscription on top (see cloud list). Watch out: far smaller catalog than OpenRouter (300+ models/40+ providers vendor claim).
 - [DevPass by LLM Gateway](https://devpass.llmgateway.io) — Subscription layer on LLM Gateway: Lite $29 = $58 usage, Pro $79 = $158, Max $179 = $358 (2× provider rates, Dec 2026), 140+ models (vendor claim; directory/terms counts conflict — see cloud list), built into OpenCode `/connect` (X: @LLMDevPass). Daily pacing 8%/9%/10%, weekly frontier cap 10%/12%/15%, Reset Passes, carryover ≤50%. Best for: flat-rate frontier+open coding without per-token billing. Watch out: personal use only, no provider pinning; detail in [cloud providers](../awesome-ai-cloud-providers/README.md).
+- OrcaRouter — 200+ models, zero markup PAYG; Hacker free tier, Team $499 (Dec 2026). Best for: zero-markup hosted routing. Watch out: young; verify provider roster/fallback depth live.
+- AI/ML API — 139 models PAYG aggregator (Dec 2026). Best for: broad catalog one key. Watch out: check markup vs provider list per model.
+- [Hugging Face Inference Providers](https://huggingface.co) — one token routing to partner hosts, no markup; PRO $9/mo incl. $2 credits (Dec 2026; free accounts get no included credit). Best for: open models without per-host accounts. Watch out: partner-host pricing/retention varies by route.
+- Manifest — gateway, self-host free / Cloud $19/mo, 700+ models, BYOK + subscription-reuse routes (Dec 2026). Best for: self-hosted gateway with cloud option. Watch out: subscription-reuse routes carry provider-ToS risk — check each.
+- Experiential — zero-markup gateway (Dec 2026; Helicone's parent is Experiential Labs — verify relation/terms live). Best for: zero-markup claim comparison. Watch out: thin public detail; verify before routing production keys.
 
 ### PAYG markup at a glance (Dec 2026, verify live)
 
@@ -32,6 +37,9 @@
 |---|---|---|
 | OpenRouter | +5.5% on credit purchases | Tokens at provider list; BYOK fee past monthly allowance |
 | Requesty | +5% on model access | EU endpoint option |
+| OrcaRouter | 0% claimed | Hacker free, Team $499 (Dec 2026) |
+| Eden AI | +5.5% platform fee | ~1,000 models (Dec 2026) |
+| HF Inference Providers | 0% | PRO $9 incl. $2 credits |
 | Vercel AI Gateway | 0% token markup (GA 3 Dec 2026, incl. BYOK fallback) | $5 free credit/mo reported — conflict: may end at first payment; Token Pass $30 = $150 credit |
 | Kilo Gateway | Provider rates, 0% token markup | 5% fee on card credit purchases (resolved live Dec 2026) |
 | Cloudflare AI Gateway | 0% with your keys; +5% on Unified Billing credits | Core gateway features free |
