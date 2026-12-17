@@ -50,6 +50,8 @@ Pick by the job in front of you, not front to back:
 
 ## Sister lists
 
+- [awesome-ai-lists](https://github.com/d123d/awesome-ai-lists) — index of all our lists; start there.
+
 - [awesome-dnd](https://github.com/d123d/awesome-dnd) — D&D tools and resources.
 - awesome-ai-tools (sister list by the same author; access may be required) — the full starred-repo inventory this repo's Tools list distills.
 
