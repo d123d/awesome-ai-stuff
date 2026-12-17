@@ -26,6 +26,8 @@ Full comparison: [engines/inference/harness](../awesome-ai-engines-inference-har
 - [Continue](https://github.com/continuedev/continue) — Open-source coding agent in editor. Best for: IDE-native, model choice. Watch out: extension churn.
 - [Crush](https://github.com/charmbracelet/crush) — Charm terminal coding agent. Best for: TUI lovers, multi-provider. Watch out: younger ecosystem.
 - [OpenClaw](https://github.com/openclaw/openclaw) — Self-hosted personal-agent gateway (chat channels, schedules, skills). Best for: always-on personal agent. Watch out: you operate it; security is yours.
+- [Muse Code](https://dev.meta.ai/products/muse-code) — Meta terminal/CI coding agent on Muse Spark/Ember/Wonder. Best for: cheapest frontier-ish coding subscription ($5/mo Everyday, Dec 2026). Watch out: Contributor mode (training on your content) default — turn off for private code.
+- [Muse](https://muse.ai) — Meta personal AI agent (app/web/WhatsApp) running on its own cloud VM: email, calendar, bookings, purchases with approval, goals that keep working. Best for: always-on personal agent without self-hosting. Watch out: US/Canada, free tier capped (Power $20/Maximum $100); closed product, no model choice.
 
 ## Agent frameworks, memory & orchestration
 
