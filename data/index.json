@@ -1,0 +1,21 @@
+{
+  "name": "awesome-ai-stuff",
+  "snapshot": "2026-12-16",
+  "purpose": "Agent-readable map of the AI landscape: providers, local models, engines/harnesses, routers, benchmarks, skills, tools.",
+  "lists": [
+    {"id": "awesome-ai-free-cloud-providers", "path": "awesome-ai-free-cloud-providers/README.md", "question": "Where can I run a model for $0, and what are the real limits?"},
+    {"id": "awesome-ai-cloud-providers", "path": "awesome-ai-cloud-providers/README.md", "question": "Full cloud field: free tiers plus paid/frontier labs and aggregators."},
+    {"id": "awesome-ai-local-models", "path": "awesome-ai-local-models/README.md", "question": "What open-weight models run on my hardware, by size tier?"},
+    {"id": "awesome-ai-engines-inference-harness", "path": "awesome-ai-engines-inference-harness/README.md", "question": "What runs the model, and what agent harness drives it?"},
+    {"id": "awesome-ai-routers", "path": "awesome-ai-routers/README.md", "question": "One endpoint, many providers — gateways and their risks."},
+    {"id": "awesome-ai-benchmarks", "path": "awesome-ai-benchmarks/README.md", "question": "Which benchmark numbers mean anything?"},
+    {"id": "awesome-ai-skills", "path": "awesome-ai-skills/README.md", "question": "SKILL.md packs and MCP servers: find, install, stay safe."},
+    {"id": "awesome-ai-tools", "path": "awesome-ai-tools/README.md", "question": "Working toolbox by job: media, 3D, voice, RAG, training, automation."}
+  ],
+  "rules": [
+    "Verify prices/free tiers live; snapshot figures rot.",
+    "Keys are custody: localhost-bind routers, never commit keys.",
+    "Free tiers may log/train on prompts; local is the private option.",
+    "Read SKILL.md/source before installing anything."
+  ]
+}
