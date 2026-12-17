@@ -217,7 +217,6 @@ Detail: [benchmarks](../awesome-ai-benchmarks/README.md).
 - [n8n](https://github.com/n8n-io/n8n) — Workflow automation, 400+ integrations, native AI nodes, self-host. Best for: glue between services. Watch out: fair-code license; credential vault care.
 - Telegram bridge pattern — cloud agent → Telegram bot → PC-side bridge (Telethon) → local coding-agent inbox/outbox; instructions out, reports back. Best for: directing a home-PC agent from anywhere. Watch out: bot token = keys to the PC; private chat only, allowlist senders.
 - GitHub-API-only pattern — when git transport is blocked/unavailable, all repo writes via REST API helpers (create/push/PR/tarball). Best for: cloud-VM agents. Watch out: rate limits (hit during this list's research); batch + cache.
-- [ai-whippers](https://github.com/d123d/ai-whippers) — Our own driver tools that whip agent work forward: last-step driver (push/merge/unstall every 2h), queue watchdog, plan-queue + deadline-alert skills, GitHub-over-REST helpers for when git transport is blocked. MIT, stdlib-only. Best for: agents that must finish the last step themselves. Watch out: prompts assume a scheduler + subagents; adapt paths/cadence.
 - [Open WebUI](https://github.com/open-webui/open-webui) / [LibreChat](https://github.com/LibreChat-AI/LibreChat) — Self-hosted chat UIs over Ollama/OpenAI-compatible APIs, MCP/skills support. Best for: household/team front door. Watch out: auth/exposure hardening.
 - [Pinokio](https://github.com/pinokiocomputer/pinokio) — One-click local AI app browser/installer. Best for: trying local tools. Watch out: install scripts — inspect first.
 - Reverse-engineering cluster — [morluto/rea](https://github.com/morluto/rea) (agent reverse-engineers apps/binaries, 501k★ Dec 2026, most-starred in our set), [awesome-reverse-engineered](https://github.com/alexgaoth/awesome-reverse-engineered) (17k+ tools index). Best for: understanding closed tools you own/use. Watch out: legality/ToS per target.
@@ -287,6 +286,13 @@ Pricing/free tiers: [cloud providers](../awesome-ai-cloud-providers/README.md) �
 - [mlabonne/llm-course](https://github.com/mlabonne/llm-course) — LLM roadmap + Colab notebooks, 85,764★ Apache-2.0 (pushed Feb 2026). Best for: structured self-study path. Watch out: link rot in roadmaps.
 - [dair-ai/Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) — Prompt/context-engineering + RAG guide, 80,859★ MIT (pushed Mar 2026). Best for: technique reference. Watch out: breadth; date-check claims.
 - [huggingface/smol-course](https://github.com/huggingface/smol-course) — Aligning small models course, 6,838★ Apache-2.0 (pushed Nov 2026). Best for: hands-on SFT/DPO on small models. Watch out: HF-stack centric.
+
+## Lifetime-deal chat aggregators (no agent API key — chat only)
+
+- ChatPlayground Unlimited — $55.30 one-time with code GIFT30 thru Dec 20, 2026. Watch out: no API key for agents; "unlimited" = fair-use caps.
+- 1minAI — $39/$59/$99 lifetime tiers (Dec 2026). Watch out: credit-metered inside; no agent API.
+- AskAnyModel — $27.97 with code SAVE12 (was thru Dec 6, 2026 — check if still live). Watch out: chat aggregator only.
+- vi3ecode Lifetime — $98.99 once, coding tool (Dec 2026). Watch out: verify actual model access/allowance before buying; lifetime = vendor-lifetime risk on all of these.
 
 ## Sources / further reading
 

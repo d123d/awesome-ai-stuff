@@ -98,6 +98,14 @@ Dec 2026, verify live: Kaggle ~30 GPU-hrs/week (2×T4/P100, 12h sessions, phone-
 
 If free tiers bind, the cheapest paid step is $3–5/mo (Dec 2026): Muse Code Everyday $5, OpenCode Go $5 first month (back ~9 Dec 2026, then $10), Google AI Plus $4.99, Poe Basic $4.99, dl.new Lite $3 (DeepSeek-only, 25M/wk — **conflict:** 12 Dec price post omits Lite), Nous Plus $20 with 7-day free trial via Hermes Mobile signup (16 Dec 2026), Command Code MOAT $5/mo annual (**price conflict:** $10/mo on pricing page vs $5/mo in X posts), Alibaba Token Plan new-user promo $3/$5 (**conflict:** ended 30 Nov 2026 intl vs extended to 1 Jan 2027 CN-side), Xiaomi MiMo $5.28/mo annual. Full terms, allowances, and traps: [Subscription & token plans](../awesome-ai-cloud-providers/README.md#subscription--token-plans-coding-agent-era) in Awesome AI Cloud Providers. Watch out: most are harness- or chat-locked allowances, not API balance.
 
+## Deals snapshot: free / one-time / opener (Dec 16, 2026 — verify live, promos rot)
+
+**Free recurring, agent-usable:** Kilo Gateway 11 free models, 200 req/hr/IP, no account · OpenRouter `:free` 50 req/day, 1,000/day after a one-time $10 credit purchase · Requesty 200 free req/day, no card · Vercel AI Gateway $5 credit/mo (stops after first purchase — keep a separate team for the free credit) · OrcaRouter 5 $0 models, 50 req/day · LLM7 keyless · Google AI Studio free Gemini · Groq free ~1,000 req/day · NVIDIA NIM free trial ~40 rpm · Cloudflare Workers AI 10k neurons/day · Inferbase $0.50/day credit + 5k req/mo · MegaNova free models · dl.new Free 10M tok/wk + one-time 50M top-up · Token Harbor free allowance · OpenCode free promo models · Copilot Free · Cerebras $5/30-day trial (card required). Detail per provider in the sections above / cloud list.
+
+**One-time unlocks worth it:** OpenRouter $10 top-up → 1,000 free req/day long-term (best $10 in this list) · Atlas Cloud point packs $99/$299/$599, 90-day expiry · prepaid credits (Kilo, BytePlus…) — check expiry before stocking up.
+
+**Openers / first-month:** OpenCode Go $5 first month (back ~Dec 9) · Command Code Go $1 · Token Harbor Agent Pass $0.99 first month · Alibaba Token Plan Lite $3 / Essential $5 new-user promo (conflict: ended Nov 30 intl vs extended CN — check checkout) · Nous Portal $20 plan 7-day free trial via mobile signup · Phoenix Grove Taster first month free (Nov 2026 source — verify) · Baudwell $1 one-day trial. BytePlus first-purchase discounts ended Mar 2026 — stale guides still cite them.
+
 ## Risks / rules for agents
 
 - **Free ≠ production.** Rate limits, model retirements, and tier deaths are routine (2026 killed several). Pin a fallback provider/model and handle 429/402 explicitly.
