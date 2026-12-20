@@ -12,6 +12,36 @@ Siblings: [root](../README.md) · [free cloud providers](../awesome-ai-free-clou
 4. Read source before installing agent-facing tools (skills/MCP/routers): credentials, unexpected network calls, instruction overrides = stop.
 5. Expect churn: media-model tools especially. Pin versions, keep pipelines in plain files/scripts so a dead tool is swappable.
 
+## ChatGPT, Codex and Claude alternatives and extensions
+
+These repositories are free to browse. Local tools may need a running model or a paid provider account. Review permissions before enabling plugins or desktop control.
+
+**Applications**
+
+- [pingdotgg/t3code](https://github.com/pingdotgg/t3code) — Run Codex, Claude Code and other local agents in one interface and approve commands from a phone.
+- [saadkamal/opensky](https://github.com/saadkamal/opensky) — Control desktop apps by voice or text on Windows, macOS and Linux. Supports local models.
+- [Valen-Team/open-skydive](https://github.com/Valen-Team/open-skydive) — Use local speech recognition, a visible pointer and approval checks for desktop actions.
+- [OpenCoworkAI/open-codesign](https://github.com/OpenCoworkAI/open-codesign) — Generate editable design artifacts locally with a choice of model providers.
+
+**Plugins and examples**
+
+- [obra/superpowers](https://github.com/obra/superpowers) — Add planning, test-driven development and code review skills to coding agents.
+- [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin) — Capture lessons from completed work and reuse them in later planning and review.
+- [openai/plugins](https://github.com/openai/plugins) — Study official Codex plugin manifests and how skills and integrations fit together.
+- [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) — Browse Anthropic’s own plugins for Claude Code and inspect their configuration.
+- [openai/openai-apps-sdk-examples](https://github.com/openai/openai-apps-sdk-examples) — Build interactive ChatGPT components with example MCP servers. Check current SDK compatibility before reuse.
+
+**Awesome lists**
+
+- [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) — Find Claude Code workflows, tools and extensions.
+- [VoltAgent/awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents) — Browse role-specific Claude Code subagents and compare their tool permissions.
+- [hashgraph-online/awesome-codex-plugins](https://github.com/hashgraph-online/awesome-codex-plugins) — Find Codex and ChatGPT plugins, skills and packaging resources.
+- [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) — Discover MCP integrations by service and task.
+
+**Archived reference**
+
+- [langchain-ai/open_deep_research](https://github.com/langchain-ai/open_deep_research) — **Archived.** Study how a configurable research agent gathers sources and writes reports. Treat the code as a historical reference.
+
 ## Coding agents & harnesses (detail in sibling list)
 
 Full comparison: [engines/inference/harness](../awesome-ai-engines-inference-harness/README.md). Shortlist only here.
